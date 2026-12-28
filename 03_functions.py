@@ -17,7 +17,6 @@ def factorial(n):
         return 1
     return n * factorial(n - 1)
 
-
 square = lambda x: x * x
 
 print(greet("Abebe"))
@@ -26,3 +25,8 @@ print("3 + 4 =", add(3, 4))
 print("Is 10 even?", is_even(10))
 print("5! =", factorial(5))
 print("Square of 9:", square(9))
+
+def subtract(a, b):
+    return a - b
+
+
