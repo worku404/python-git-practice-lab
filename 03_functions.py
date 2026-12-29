@@ -17,6 +17,8 @@ def factorial(n):
         return 1
     return n * factorial(n - 1)
 
+def multply(x, y):
+    return x * y
 
 square = lambda x: x * x
 
